@@ -1,0 +1,47 @@
+*{
+   
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: blue;
+}
+.wrapper {
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    background-color: aqua;
+    width: 400px;
+    padding: 40px 30px;
+}
+.form-titel {
+    margin: 0;
+    text-align: center;
+    padding: 0 40px;
+    color: blue;
+}
+.form-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.box {
+    margin-bottom: 10px;
+    width: 300px;
+}
+.input-text, .input-password {
+     width: 100%;
+     border-radius: 20px;
+     padding: 10px 5px;
+}
+.form-btn {
+    border-radius: 22px;
+    width: 200px;
+    padding: 10px;
+    background-color: blue;
+    cursor: pointer;
+}
